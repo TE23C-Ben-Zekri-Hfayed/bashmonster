@@ -1,0 +1,14 @@
+C:\Users\hfayed.benzekri\bashmonster\Bash-a-monster\bin\Debug\net9.0\Bash-a-monster.exe
+C:\Users\hfayed.benzekri\bashmonster\Bash-a-monster\bin\Debug\net9.0\Bash-a-monster.deps.json
+C:\Users\hfayed.benzekri\bashmonster\Bash-a-monster\bin\Debug\net9.0\Bash-a-monster.runtimeconfig.json
+C:\Users\hfayed.benzekri\bashmonster\Bash-a-monster\bin\Debug\net9.0\Bash-a-monster.dll
+C:\Users\hfayed.benzekri\bashmonster\Bash-a-monster\bin\Debug\net9.0\Bash-a-monster.pdb
+C:\Users\hfayed.benzekri\bashmonster\Bash-a-monster\obj\Debug\net9.0\Bash-a-monster.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hfayed.benzekri\bashmonster\Bash-a-monster\obj\Debug\net9.0\Bash-a-monster.AssemblyInfoInputs.cache
+C:\Users\hfayed.benzekri\bashmonster\Bash-a-monster\obj\Debug\net9.0\Bash-a-monster.AssemblyInfo.cs
+C:\Users\hfayed.benzekri\bashmonster\Bash-a-monster\obj\Debug\net9.0\Bash-a-monster.csproj.CoreCompileInputs.cache
+C:\Users\hfayed.benzekri\bashmonster\Bash-a-monster\obj\Debug\net9.0\Bash-a-monster.dll
+C:\Users\hfayed.benzekri\bashmonster\Bash-a-monster\obj\Debug\net9.0\refint\Bash-a-monster.dll
+C:\Users\hfayed.benzekri\bashmonster\Bash-a-monster\obj\Debug\net9.0\Bash-a-monster.pdb
+C:\Users\hfayed.benzekri\bashmonster\Bash-a-monster\obj\Debug\net9.0\Bash-a-monster.genruntimeconfig.cache
+C:\Users\hfayed.benzekri\bashmonster\Bash-a-monster\obj\Debug\net9.0\ref\Bash-a-monster.dll
